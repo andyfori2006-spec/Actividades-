@@ -1,0 +1,40 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+110
+'Hola con este programa podra saber cuales años que ya fueron bisiestos y los que siguen en la lista de serlo'
+4
+1
+74
+'Por favor ingrese el año en el cual tiene interes de saber si es bsiesto'
+5
+1
+1
+b
+6
+1
+1
+x
+7
+b mod 4
+7
+0
+1
+3
+x=0
+4
+1
+33
+'El año ingresado no es bisiesto'
+13
+4
+1
+31
+'El año ingresado es bisisesto'
+13
+1

@@ -1,0 +1,50 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+64
+'Hola aca podra convertir de grados celsius a grados fahrenheit'
+4
+1
+46
+'Por favor ingrese su valor en grados celsius'
+5
+1
+6
+grados
+6
+1
+11
+gfahrenheit
+15
+(grados*9/5)+32
+4
+1
+125
+'Su valor en grados fahrenheit es ',gfahrenheit,' Ahora vamos a ver si a esos grados ya esta el punto de ebullicion del agua'
+7
+0
+1
+16
+gfahrenheit>=212
+6
+1
+10
+gfaltantes
+15
+212-gfahrenheit
+4
+1
+97
+'No a su temperatura le falta ',gfaltantes,' grados para llevar el agua a su punto de ebullicion'
+13
+4
+1
+64
+'Si a ',gfahrenheit,' ya esta el agua en su punto de ebullicion'
+13
+1
